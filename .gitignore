@@ -1,3 +1,4 @@
+output/
 # Written by IG Publisher when the template is loaded from a local folder
 .index.db
 .index.json

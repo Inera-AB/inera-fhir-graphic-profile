@@ -1,10 +1,4 @@
-{% comment %}
-  Inera override of fhir2.base.template's includes/fragment-pagebegin.html
-  (HL7/ig-template-base2 15c5cf9). The only change is on the h2 heading-prefix
-  line: `label` is an array (split: '.0'), and since 2d36135 it is passed to
-  `escape`, which prints it as ["9"]. `join: ''` turns it back into the text
-  the template printed before. Delete this file once the base template is fixed.
-{% endcomment %}<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE HTML>
 {% assign baselang = include.lang | default: '' | slice: 0,2 | downcase %}
 {% assign rtl_langs = "ar,dv,fa,ha,he,iw,ji,ps,sd,ug,ur,yi" | split: "," %}
